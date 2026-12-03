@@ -77,3 +77,7 @@ To train another LoRA from the v2 dataset, choose a new output filename.
 ~~~shell
 python scripts/train_lora.py --data dataset/v2/images --output output/my_lora.safetensors
 ~~~
+
+## Examples / 出图对比
+
+[View the v3 before/after gallery with prompts and seeds / 查看 v3 挂载前后对比图、提示词和种子](examples/v3/README.md)
