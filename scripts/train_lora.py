@@ -115,8 +115,8 @@ def verify_lora(unet, adapters, scheduler, example, args, device, dtype):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", type=Path, default=PROJECT / "models")
-    parser.add_argument("--data", type=Path, default=PROJECT / "dataset" / "v1" / "images")
-    parser.add_argument("--output", type=Path, default=PROJECT / "output" / "anime_lora.safetensors")
+    parser.add_argument("--data", type=Path, default=PROJECT / "dataset" / "v2" / "images")
+    parser.add_argument("--output", type=Path, default=PROJECT / "output" / "v2"  / "anime_lora.safetensors")
     parser.add_argument("--width", type=int, default=512)
     parser.add_argument("--height", type=int, default=768)
     parser.add_argument("--steps", type=int, default=400)

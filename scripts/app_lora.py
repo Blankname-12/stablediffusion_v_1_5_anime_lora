@@ -10,7 +10,7 @@ from lora import merge_lora
 
 
 # 每次出图改这里 / Edit these settings before running.
-PROMPT = "1girl, long silver hair, blue eyes, half body, soft side lighting, clear line art, cel shading, blurred blue sky and clouds background, anime illustration, high quality"
+PROMPT = "anime illustration, 1girl, white hair, cat ears, golden eyes, black turtleneck sweater, half body, side sitting pose, warm desk lamp light, blurred wooden bookshelf background, detailed fur"
 NEGATIVE_PROMPT = "blurry, watermark, signature"
 SEED = 2026
 WIDTH, HEIGHT = 512, 768
@@ -19,7 +19,7 @@ CFG = 7.5
 LORA_STRENGTH = 1.0
 
 PROJECT = Path(__file__).resolve().parents[1]
-LORA_PATH = PROJECT / "output" / "v1" / "anime_lora.safetensors"
+LORA_PATH = PROJECT / "output" / "v2" / "anime_lora.safetensors"
 
 
 def generate(pipe):

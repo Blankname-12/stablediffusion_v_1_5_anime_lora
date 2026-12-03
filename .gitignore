@@ -6,3 +6,6 @@ __pycache__/
 !/output/v1/
 /output/v1/*
 !/output/v1/anime_lora.safetensors
+!/output/v2/
+/output/v2/*
+!/output/v2/anime_lora.safetensors

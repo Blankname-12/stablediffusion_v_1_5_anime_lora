@@ -66,3 +66,14 @@ Run the comparison script to generate a pair of images with the same prompt and 
 ~~~shell
 python scripts/app_lora.py
 ~~~
+## Version 2 / 第二版
+
+Version 2 reuses the 160 v1 images and adds the same **anime illustration** prefix to each training caption. Its LoRA is available at output/v2/anime_lora.safetensors.  
+第二版沿用 v1 的 160 张图，在每份训练标注开头加入 **anime illustration**。权重保存在 output/v2/anime_lora.safetensors。
+
+To train another LoRA from the v2 dataset, choose a new output filename.  
+用 v2 数据再训一份 LoRA 时，请指定一个新的输出文件名。
+
+~~~shell
+python scripts/train_lora.py --data dataset/v2/images --output output/my_lora.safetensors
+~~~
