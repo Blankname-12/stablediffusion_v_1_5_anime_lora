@@ -1,0 +1,8 @@
+.vscode
+/models/
+__pycache__/
+/dataset/images/
+/output/*
+!/output/v1/
+/output/v1/*
+!/output/v1/anime_lora.safetensors

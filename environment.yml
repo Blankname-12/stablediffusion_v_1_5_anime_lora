@@ -1,0 +1,23 @@
+name: sd_lora
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda
+  - numpy
+  - pip:
+    - diffusers
+    - transformers
+    - accelerate
+    - huggingface-hub
+    - safetensors
+    - pillow
+    - tqdm
+    # xformers 先不装（与 PyTorch 2.1.0 不兼容，后续可单独处理）
