@@ -3,6 +3,22 @@
 A small Python project for LoRA training and inference with Stable Diffusion 1.5.  
 一个用 Python 实现的 Stable Diffusion 1.5 LoRA 后训练项目，包含训练和出图。
 
+## Anime girl comparisons / 二次元动漫少女对比
+
+Left: SD 1.5 without LoRA. Right: SD 1.5 with LoRA.  
+每张拼图左边无 LoRA，右边有 LoRA。
+
+| Pink-haired girl / 粉发少女 | Winter scarf / 冬日围巾 |
+| --- | --- |
+| ![Pink-haired girl, before and after LoRA](examples/v3/pink-haired-character.png) | ![Winter scarf, before and after LoRA](examples/v3/winter-scarf.png) |
+
+| Headphone artist / 耳机少女 | Magic academy / 魔法学院少女 |
+| --- | --- |
+| ![Headphone artist, before and after LoRA](examples/v3/headphone-artist.png) | ![Magic academy, before and after LoRA](examples/v3/magic-academy.png) |
+
+[Prompts and seeds / 完整提示词和种子](examples/v3/README.md)
+
+
 ## Download the model / 下载底模
 
 Run **one** command from the project root. The downloader uses the Python standard library.  
@@ -78,6 +94,3 @@ To train another LoRA from the v2 dataset, choose a new output filename.
 python scripts/train_lora.py --data dataset/v2/images --output output/my_lora.safetensors
 ~~~
 
-## Examples / 出图对比
-
-[View the v3 before/after gallery with prompts and seeds / 查看 v3 挂载前后对比图、提示词和种子](examples/v3/README.md)
